@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat roullete</title>
+    <link rel="stylesheet" href="Web2.css">
+</head>
+<body>
+    <div class="Menu">    
+    <h1 >Cats</h1>
+    <p>Cats are small, carnivorous mammals that are often kept as pets. They are known for their agility, playfulness, and ability to hunt vermin.</p>
+    <a href="https://static.scientificamerican.com/sciam/cache/file/9CAE9C60-8BC5-4CA3-95C180EFACDD99FD_source.jpg?w=600">Click here to see a cat</a>
+    <button id = "randomizer"> Click me to get your cat breed </button>
+</div>
+<div id="catdisplay" class="display-area">
+ Your cat breed will appear here
+</div>
+<script>
+     const catbreeds = [
+    "Abyssinian",
+    "Bengal",
+    "Siamese",
+    "Persian",
+    "Maine Coon",
+    "Sphynx",
+    ]
+
+    const catDisplay = document.getElementById("catdisplay");
+    const Button = document.getElementById("randomizer");
+
+    function RandomCatBreed() {
+        const randomIndex = Math.floor(Math.random() * catbreeds.length);
+        const randomBreed = catbreeds[randomIndex];
+        catDisplay.innerHTML =  `Your random cat breed is: ${randomBreed}`;
+        
+    }
+    Button.addEventListener('click', RandomCatBreed);
+</script>
+</body>
+</html>
